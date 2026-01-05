@@ -1,0 +1,14 @@
+<template>
+    <lightning-card>
+        <lightning-record-edit-form 
+        title="Lightning-Record-Edit-Form"
+        object-api-name={objectName}>
+        <lightning-input-field field-name={fields.Contact_Name}></lightning-input-field>
+        <lightning-input-field field-name={fields.Contact_Phone}></lightning-input-field>
+        <lightning-input-field field-name={fields.Contact_Email}></lightning-input-field>
+        <lightning-input-field field-name={fields.Contact_Title}></lightning-input-field>
+        <lightning-input-field field-name={fields.Contact_AccountId}></lightning-input-field>
+        <lightning-button class="slds-m-top_small" variant="brand" type="submit" label="Save"></lightning-button>
+        <lightning-button class="slds-m-top_small" variant="brand" type="reset" label="Reset"></lightning-button>
+</lightning-record-edit-form></lightning-card>
+</template>
